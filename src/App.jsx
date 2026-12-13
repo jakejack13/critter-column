@@ -14,7 +14,7 @@ function App() {
   const [error, setError] = useState(false)
 
   useEffect(() => {
-    fetch('/messages.json')
+    fetch(`${import.meta.env.BASE_URL}messages.json`)
       .then(res => {
         if (!res.ok) throw new Error('Network response was not ok')
         return res.json()
